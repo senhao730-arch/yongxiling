@@ -1,0 +1,49 @@
+{
+  "title": "永熙陵 · 神道步行",
+  "original_html": {
+    "bytes": 220375495,
+    "sha256": "696acf0b9aa0e059afde9ba1d6e760b1f7877b1aba58c3d1e5b6fbb757a45e5b"
+  },
+  "model": {
+    "bytes": 163084028,
+    "sha256": "1eb66e3a440a0503e9bf19c644b30bf64807cad9ced41980150eabd98e607c81",
+    "chunk_bytes": 25165824,
+    "parts": [
+      {
+        "path": "model/1eb66e3a440a0503e9bf19c644b30bf64807cad9ced41980150eabd98e607c81/000.bin",
+        "bytes": 25165824,
+        "sha256": "41438bca262e6740849bf5b3cdfca918657180c4ae679095523e94b5b6d69519"
+      },
+      {
+        "path": "model/1eb66e3a440a0503e9bf19c644b30bf64807cad9ced41980150eabd98e607c81/001.bin",
+        "bytes": 25165824,
+        "sha256": "01a4992e1535a330fb5238580c4c18e1dc998106007f5469f7ea1a5cef9a80a9"
+      },
+      {
+        "path": "model/1eb66e3a440a0503e9bf19c644b30bf64807cad9ced41980150eabd98e607c81/002.bin",
+        "bytes": 25165824,
+        "sha256": "b1e3bc34369ec0b49f3fed438fb7b8d9bf2240c3f8e75306136c2f11ab5429af"
+      },
+      {
+        "path": "model/1eb66e3a440a0503e9bf19c644b30bf64807cad9ced41980150eabd98e607c81/003.bin",
+        "bytes": 25165824,
+        "sha256": "d5899bc88298134bfab5a266c1ece123f7f01877c9531f71ed8b20efaf824823"
+      },
+      {
+        "path": "model/1eb66e3a440a0503e9bf19c644b30bf64807cad9ced41980150eabd98e607c81/004.bin",
+        "bytes": 25165824,
+        "sha256": "cc2c2d2bafe42b287c5a8d162d54ac146857738627e6736eae8cfbca94bbca5e"
+      },
+      {
+        "path": "model/1eb66e3a440a0503e9bf19c644b30bf64807cad9ced41980150eabd98e607c81/005.bin",
+        "bytes": 25165824,
+        "sha256": "3cfd67cf1a970910ad7ace5ffa9a4a71b54fb9b4fd719a2032a1f17d70893722"
+      },
+      {
+        "path": "model/1eb66e3a440a0503e9bf19c644b30bf64807cad9ced41980150eabd98e607c81/006.bin",
+        "bytes": 12089084,
+        "sha256": "fc628c620605bb993f3f2449e58298700f3e002dcde2a818340e497087e1e463"
+      }
+    ]
+  }
+}
